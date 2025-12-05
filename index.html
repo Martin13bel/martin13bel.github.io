@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C.N. CROSS NET LTD</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background: #f7f7f7;
+            color: #222;
+        }
+
+        /* Left Sidebar Menu */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 240px;
+            height: 100%;
+            background: #1f1f1f;
+            color: #fff;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        .sidebar h2 {
+            font-size: 20px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .sidebar a {
+            display: block;
+            margin: 15px 0;
+            color: #ddd;
+            text-decoration: none;
+            font-size: 16px;
+            transition: 0.2s;
+        }
+
+        .sidebar a:hover {
+            color: #fff;
+            margin-left: 4px;
+        }
+
+        /* Main Content */
+        .content {
+            margin-left: 260px;
+        }
+
+        section {
+            padding: 80px 60px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        h1, h2 {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 30px;
+        }
+
+        p {
+            max-width: 850px;
+            line-height: 1.7;
+            font-size: 18px;
+        }
+
+        /* HERO */
+        .hero {
+            position: relative;
+            height: 100vh;
+            background-image: url('https://plus.unsplash.com/premium_photo-1720287601300-cf423c3d6760?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.55);
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: #fff;
+            width: 70%;
+        }
+
+        .hero-content h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 22px;
+            line-height: 1.6;
+        }
+
+        /* Services */
+        .service-box, .benefit-box, .process-box {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #fff;
+            border-left: 4px solid #3f3f3f;
+        }
+
+        /* Contacts Section */
+        .contact-section {
+            display: flex;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .contact-text {
+            flex: 1;
+        }
+
+        .contact-image {
+            flex: 1;
+            background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 100%;
+        }
+
+        /* Footer */
+        footer {
+            padding: 30px;
+            background: #1f1f1f;
+            color: #ccc;
+            text-align: center;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>Navigation</h2>
+        <a href="#hero">Home</a>
+        <a href="#about">Who We Are</a>
+        <a href="#services">Our Expertise</a>
+        <a href="#benefits">Why Work With Us</a>
+        <a href="#process">Our Process</a>
+        <a href="#contacts">Contact Us</a>
+    </div>
+
+    <div class="content">
+
+        <!-- HERO / MAIN SCREEN -->
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <h1>C.N. CROSS NET LTD</h1>
+                <p>We help organisations strengthen their decision-making, optimise internal processes, 
+                   and maintain reliable IT infrastructure that supports long-term growth. 
+                   Our approach combines precise analysis with practical business and technology expertise.</p>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>Who We Are</h2>
+            <p>
+                C.N. CROSS NET LTD is a consulting company committed to helping businesses develop sustainable 
+                management structures, improve operational efficiency, and adopt technology solutions that actually work. 
+                We analyse current organisational workflows, detect performance bottlenecks, and create actionable strategies 
+                tailored to the company’s structure and goals. Our specialists combine knowledge of finance, business development, 
+                and IT operations to deliver full-cycle support. We work closely with clients to ensure each solution is practical, 
+                measurable, and aligned with future growth.
+            </p>
+        </section>
+
+        <!-- SERVICES -->
+        <section id="services">
+            <h2>Our Expertise</h2>
+
+            <div class="service-box">
+                <h3>Management Consulting</h3>
+                <p>
+                    We evaluate organisational structure and leadership workflows, helping companies build more effective 
+                    decision-making systems. Our team develops tailored strategies that help optimise resources, reduce risks, 
+                    and increase overall business performance.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <h3>Business Development Consulting</h3>
+                <p>
+                    We support companies in identifying new market opportunities, designing scalable business models, 
+                    and improving internal processes. Our consultations help organisations grow safely and sustainably 
+                    while maintaining full control over operations.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <h3>IT Support & Infrastructure</h3>
+                <p>
+                    From system maintenance to long-term IT strategy, we ensure that each client has a stable, secure, 
+                    and efficient technological environment. Our approach focuses on reliability, quick response, and 
+                    upgrades that make everyday work easier and safer.
+                </p>
+            </div>
+        </section>
+
+        <!-- BENEFITS -->
+        <section id="benefits">
+            <h2>Why Companies Choose Us</h2>
+
+            <div class="benefit-box">
+                <h3>Tailored, Real-World Solutions</h3>
+                <p>
+                    Every recommendation we give is based on specific data, operational needs, and the real situation 
+                    within your organisation—not generic “best practice” templates.
+                </p>
+            </div>
+
+            <div class="benefit-box">
+                <h3>Full Integration of Business & IT</h3>
+                <p>
+                    Our specialists connect management strategy with technical infrastructure, ensuring that both 
+                    business and technology grow in sync and support each other.
+                </p>
+            </div>
+
+            <div class="benefit-box">
+                <h3>Reliable Long-Term Partnership</h3>
+                <p>
+                    We work with clients continuously, adapting solutions as the company grows and as market conditions change, 
+                    ensuring consistent and stable operational development.
+                </p>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section id="process">
+            <h2>How We Work</h2>
+
+            <div class="process-box">
+                <h3>1. Detailed Assessment</h3>
+                <p>
+                    We analyse your current business and IT environment, identify challenges, and gather all necessary insights 
+                    to understand the full operational landscape.
+                </p>
+            </div>
+
+            <div class="process-box">
+                <h3>2. Strategy & Implementation Plan</h3>
+                <p>
+                    Based on our findings, we create a practical and achievable roadmap that outlines recommended steps, expected outcomes, 
+                    and long-term performance improvements.
+                </p>
+            </div>
+
+            <div class="process-box">
+                <h3>3. Execution & Ongoing Support</h3>
+                <p>
+                    We guide you through implementation, monitor performance, make improvements, and provide continuous support to ensure 
+                    lasting results and stable growth.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACTS -->
+        <section id="contacts" class="contact-section">
+            <div class="contact-text">
+                <h2>Get In Touch</h2>
+                <p>
+                    If you would like to discuss your business goals, receive a consultation, or request information about 
+                    our services, feel free to contact us by email. We respond quickly and provide clear, practical guidance. 
+                    Let us help your company move forward with confidence.
+                </p>
+
+                <p><strong>Email:</strong> office@cncrossnet.services<br>
+                <strong>Address:</strong> Larnaca Court 1, Flat 202, 6 Deisdaimonas Larnaca, 6016</p>
+            </div>
+
+            <div class="contact-image"></div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            © C.N. CROSS NET LTD — Professional Consulting & IT Support Services
+        </footer>
+
+    </div>
+
+</body>
+</html>
